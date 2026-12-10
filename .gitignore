@@ -1,0 +1,25 @@
+# Generated timelapses and temporary recording files
+ChessTimelapses/
+*.part.webm
+*.webm
+*.mp4
+
+# Logs
+*.log
+chess_timelapse.log
+
+# Byte-compiled / cache / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
